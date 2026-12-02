@@ -56,7 +56,7 @@ We are ready to integrate **ProxSuite** within other optimization ecosystems.
 **Proxsuite** is versatile, offering through a unified API advanced algorithms specialized for efficiently exploiting problem structures:
 
    - dense, sparse, and matrix-free matrix factorization backends,
-   - advanced warm-starting options (e.g., equality-constrained initial guess, warm-start or cold-start options from previous results),
+   - advanced warm-starting options (e.g., equality-constrained initial guess, warm-start or cold-start options from previous results).
 
 
 with dedicated features for
