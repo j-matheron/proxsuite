@@ -1,5 +1,5 @@
-[workspace]
-name = "proxsuite
+[workspace
+name = "proxsuite"
 version = "0.8.4"
 description = "The Advanced Proximal Optimization Toolbox"
 platforms = ["linux-64", "osx-64", "osx-arm64", "win-64"]
