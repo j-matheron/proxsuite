@@ -176,7 +176,8 @@ You are still responsible for everything it produces.
 
 ### AI agent
 
-Don't submit contributions automatically with an AI agent. It breaks the responsibility and communication rules.
+Don't submit contributions automatically with an AI agent. 
+It breaks the responsibility and communication rules.
 
 ## Licensing
 
