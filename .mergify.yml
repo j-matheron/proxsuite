@@ -1,0 +1,11 @@
+merge_queue:
+  max_parallel_checks: 1
+
+queue_rules:
+  - name: default
+    merge_method: merge
+    update_method: rebase
+    queue_conditions:
+      - check-success = check-linux
+    merge_conditions:
+      - check-success = check-linux
