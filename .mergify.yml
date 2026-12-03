@@ -9,8 +9,10 @@ queue_rules:
       - check-success = check-linux
       - check-success = check-pixi
       - check-success = check-gh-pages
+      - check-success = pre-commit.ci - pr
     merge_conditions:
       - check-success = check-linux
       - check-success = check-pixi
       - check-success = check-gh-pages
+      - check-success = pre-commit.ci - pr
 
