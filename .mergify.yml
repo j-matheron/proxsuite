@@ -7,5 +7,10 @@ queue_rules:
     update_method: rebase
     queue_conditions:
       - check-success = check-linux
+      - check-success = check-pixi
+      - check-success = check-gh-pages
     merge_conditions:
       - check-success = check-linux
+      - check-success = check-pixi
+      - check-success = check-gh-pages
+
